@@ -21,11 +21,11 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.posthog.com https://*.sentry.io https://cdn.jsdelivr.net https://*.unicorn.studio",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.posthog.com https://cdn.jsdelivr.net https://*.unicorn.studio",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "img-src 'self' data: blob: https:",
       "font-src 'self' https://fonts.gstatic.com",
-      "connect-src 'self' https://*.posthog.com https://*.sentry.io https://*.ingest.sentry.io https://*.unicorn.studio https://cdn.jsdelivr.net",
+      "connect-src 'self' https://*.posthog.com https://*.unicorn.studio https://cdn.jsdelivr.net",
       "worker-src 'self' blob:",
       "frame-src 'none'",
       "object-src 'none'",
